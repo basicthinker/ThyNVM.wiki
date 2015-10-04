@@ -3,10 +3,20 @@
 ### Build an optimal gem5 executable for X86
 
 You may need to install g++, scons, swig, python-dev, zlib1g-dev, and m4 (all Ubuntu package names) before invoking the following command:
-
-`scons build/X86/gem5.opt -j8`
-
+```
+scons build/X86/gem5.opt -j8
+```
 Full explanation of the above command line: http://www.m5sim.org/Build_System
+
+### Run a simple benchmark
+
+You can use your own (statically linked) programs, or `make` some in the benchmarks dir.
+
+To try default configuration, run an example in the system call emulation (SE) mode:
+```
+./build/X86/gem5.opt ./configs/example/se.py --cpu-type=timing --caches --l2cache -c ./benchmarks/hash_table.o -o '1 32'
+```
+"--caches" requires CPU L1 caches.
 
 ### Integration with IDE
 
