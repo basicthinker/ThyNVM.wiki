@@ -1,1 +1,1 @@
-&copy; [Jinglei Ren](http://jinglei.ren.systems) \<jinglei.ren@persper.com\>
+Copyright &copy; [Jinglei Ren](http://jinglei.ren.systems) \<jinglei.ren@persper.com\>
