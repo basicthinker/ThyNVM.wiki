@@ -1,3 +1,5 @@
+# Quick Start
+
 ### Build an optimal X86 simulator
 
 You may need to install g++, scons, swig, python-dev, zlib1g-dev, and m4 (all Ubuntu package names) before invoking the following command:
