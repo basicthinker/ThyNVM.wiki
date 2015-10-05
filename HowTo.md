@@ -23,5 +23,5 @@ Tips:<br/>
  system.l3
       |(mem_side)       cpu[i]._uncached_slave/master_ports
       |(slave)                       |(master/slave) 
- system.membus-----------------------|
+ system.membus----------------------|
  ```
