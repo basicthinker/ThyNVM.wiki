@@ -32,7 +32,7 @@ Tips:<br/>
 
 1. Add a new class for NVM<br/>
 For a typical setup, refer to [commit a3a4a69](https://github.com/basicthinker/THNVM/commit/a3a4a693d6b80bb8f2cc238356f56049f8d248e0). If a new file is created, we have to include it in the SConscript of the same directory.
-2. Add a virtual crossbar class for logic connection purpose<br/>
+2. Add a virtual crossbar class for logic connection purpose only<br/>
 `VirtualXBar` is added in [commit 9d3cb9f](https://github.com/basicthinker/THNVM/commit/9d3cb9fac15abded7936dd6bf28f086221c43d18).
 3. Create and connect both memory controllers<br/>
 We need new options and a function to do so as in [commit 4e64916](https://github.com/basicthinker/THNVM/commit/4e64916d13d71a4cf48ba830a3a5b04636bffa9d).
