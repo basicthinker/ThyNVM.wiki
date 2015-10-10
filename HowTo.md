@@ -1,3 +1,5 @@
+An example-based quick tutorial for developers to extend gem5/THNVM.
+
 ### How to add a shared L3 cache?
 
 1. Set cache properties<br/>
@@ -25,3 +27,15 @@ Tips:<br/>
       |(slave)                       |(master/slave) 
  system.membus----------------------|
  ```
+
+### How to add both DRAM and NVM in parallel?
+
+1. Add a new class for NVM<br/>
+For a typical setup, refer to [commit a3a4a69](https://github.com/basicthinker/THNVM/commit/a3a4a693d6b80bb8f2cc238356f56049f8d248e0). If a new file is created, we have to include it in the SConscript of the same directory.
+2. Add a virtual crossbar class for logic connection purpose<br/>
+`VirtualXBar` is added in [commit 9d3cb9f](https://github.com/basicthinker/THNVM/commit/9d3cb9fac15abded7936dd6bf28f086221c43d18).
+3. Create and connect both memory controllers<br/>
+We need new options and a function to do so as in [commit 4e64916](https://github.com/basicthinker/THNVM/commit/4e64916d13d71a4cf48ba830a3a5b04636bffa9d).
+4. Make the simulation script for THNVM system-call emulation (SE)<br/>
+The differences between this script and the example SE script configs/example/se.py can be found in [commit 0662602](https://github.com/basicthinker/THNVM/commit/066260280a30e39b56272c36966542232bb41911).
+
