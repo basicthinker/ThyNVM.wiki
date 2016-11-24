@@ -1,1 +1,1 @@
-&copy; 2015 [Jinglei Ren](http://jinglei.ren.systems) \<jinglei.ren@persper.com\>
+&copy; 2015 [Jinglei Ren](http://jinglei.ren.systems) \<jinglei@persper.com\>
